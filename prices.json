@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03 22:11 UTC",
+  "asOf": "2026-12-04 11:36 UTC",
   "holdings": {
     "AMZN": {
       "price": 258.78,
@@ -178,12 +178,12 @@
       "priceDate": "2026-12-03"
     },
     "SNDK": {
-      "price": 101.12,
+      "price": 94.395,
       "ath": 294.2987,
       "high52": 294.2987,
-      "belowATH": 65.6404,
-      "below52": 65.6404,
-      "priceDate": "2026-12-03"
+      "belowATH": 67.9254,
+      "below52": 67.9254,
+      "priceDate": "2026-11-19"
     },
     "SPCX": {
       "price": 138.74,
