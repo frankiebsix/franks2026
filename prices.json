@@ -1,197 +1,197 @@
 {
-  "asOf": "2026-12-08 08:22 UTC",
+  "asOf": "2026-12-09 07:46 UTC",
   "holdings": {
     "AMZN": {
-      "price": 255.26,
+      "price": 259.43,
       "ath": 287.2,
       "high52": 287.2,
-      "belowATH": 11.1212,
-      "below52": 11.1212,
-      "priceDate": "2026-12-07"
+      "belowATH": 9.6692,
+      "below52": 9.6692,
+      "priceDate": "2026-12-08"
     },
     "AVGO": {
-      "price": 310.22,
+      "price": 312.04,
       "ath": 495.0,
       "high52": 495.0,
-      "belowATH": 37.3293,
-      "below52": 37.3293,
-      "priceDate": "2026-12-07"
+      "belowATH": 36.9616,
+      "below52": 36.9616,
+      "priceDate": "2026-12-08"
     },
     "BE": {
-      "price": 195.27,
+      "price": 188.74,
       "ath": 351.28,
       "high52": 351.28,
-      "belowATH": 44.4119,
-      "below52": 44.4119,
-      "priceDate": "2026-12-07"
+      "belowATH": 46.2708,
+      "below52": 46.2708,
+      "priceDate": "2026-12-08"
     },
     "CAT": {
-      "price": 563.69,
+      "price": 563.4,
       "ath": 1073.46,
       "high52": 1073.46,
-      "belowATH": 47.4885,
-      "below52": 47.4885,
-      "priceDate": "2026-12-07"
+      "belowATH": 47.5155,
+      "below52": 47.5155,
+      "priceDate": "2026-12-08"
     },
     "CIBR": {
-      "price": 107.64,
-      "ath": 112.5,
-      "high52": 112.5,
-      "belowATH": 4.32,
-      "below52": 4.32,
-      "priceDate": "2026-12-07"
+      "price": 112.54,
+      "ath": 114.01,
+      "high52": 114.01,
+      "belowATH": 1.2894,
+      "below52": 1.2894,
+      "priceDate": "2026-12-08"
     },
     "COHR": {
-      "price": 238.95,
+      "price": 230.5,
       "ath": 440.0,
       "high52": 440.0,
-      "belowATH": 45.6932,
-      "below52": 45.6932,
-      "priceDate": "2026-12-07"
+      "belowATH": 47.6136,
+      "below52": 47.6136,
+      "priceDate": "2026-12-08"
     },
     "CRWD": {
-      "price": 245.47,
+      "price": 257.23,
       "ath": 286.99,
       "high52": 286.99,
-      "belowATH": 14.4674,
-      "below52": 14.4674,
-      "priceDate": "2026-12-07"
+      "belowATH": 10.3697,
+      "below52": 10.3697,
+      "priceDate": "2026-12-08"
     },
     "DRAM": {
-      "price": 39.56,
+      "price": 39.82,
       "ath": 81.34,
       "high52": 81.34,
-      "belowATH": 51.3646,
-      "below52": 51.3646,
-      "priceDate": "2026-12-07"
+      "belowATH": 51.045,
+      "below52": 51.045,
+      "priceDate": "2026-12-08"
     },
     "FTSM": {
-      "price": 59.575,
+      "price": 59.565,
       "ath": 72.28,
       "high52": 60.91,
-      "belowATH": 17.5775,
-      "below52": 2.1918,
-      "priceDate": "2026-12-07"
+      "belowATH": 17.5913,
+      "below52": 2.2082,
+      "priceDate": "2026-12-08"
     },
     "GLW": {
-      "price": 107.1,
+      "price": 106.85,
       "ath": 271.78,
       "high52": 271.78,
-      "belowATH": 60.5931,
-      "below52": 60.5931,
-      "priceDate": "2026-12-07"
+      "belowATH": 60.6851,
+      "below52": 60.6851,
+      "priceDate": "2026-12-08"
     },
     "GOOG": {
-      "price": 283.98,
+      "price": 280.06,
       "ath": 404.47,
       "high52": 404.47,
-      "belowATH": 29.7896,
-      "below52": 29.7896,
-      "priceDate": "2026-12-07"
+      "belowATH": 30.7588,
+      "below52": 30.7588,
+      "priceDate": "2026-12-08"
     },
     "GRID": {
-      "price": 156.76,
+      "price": 156.63,
       "ath": 199.99,
       "high52": 199.99,
-      "belowATH": 21.6161,
-      "below52": 21.6161,
-      "priceDate": "2026-12-07"
+      "belowATH": 21.6811,
+      "below52": 21.6811,
+      "priceDate": "2026-12-08"
     },
     "GRNY": {
-      "price": 24.32,
+      "price": 24.43,
       "ath": 28.88,
       "high52": 28.88,
-      "belowATH": 15.7895,
-      "below52": 15.7895,
-      "priceDate": "2026-12-07"
+      "belowATH": 15.4086,
+      "below52": 15.4086,
+      "priceDate": "2026-12-08"
     },
     "GS": {
-      "price": 801.5,
+      "price": 806.23,
       "ath": 1153.99,
       "high52": 1153.99,
-      "belowATH": 30.5453,
-      "below52": 30.5453,
-      "priceDate": "2026-12-07"
+      "belowATH": 30.1354,
+      "below52": 30.1354,
+      "priceDate": "2026-12-08"
     },
     "IONQ": {
-      "price": 31.21,
+      "price": 31.05,
       "ath": 84.64,
       "high52": 73.65,
-      "belowATH": 63.1262,
-      "below52": 57.6239,
-      "priceDate": "2026-12-07"
+      "belowATH": 63.3152,
+      "below52": 57.8411,
+      "priceDate": "2026-12-08"
     },
     "LITE": {
-      "price": 552.29,
+      "price": 557.22,
       "ath": 1143.0,
       "high52": 1143.0,
-      "belowATH": 51.6807,
-      "below52": 51.6807,
-      "priceDate": "2026-12-07"
+      "belowATH": 51.2493,
+      "below52": 51.2493,
+      "priceDate": "2026-12-08"
     },
     "LLY": {
-      "price": 1428.54,
+      "price": 1424.1,
       "ath": 1475.25,
       "high52": 1475.25,
-      "belowATH": 3.1662,
-      "below52": 3.1662,
-      "priceDate": "2026-12-07"
+      "belowATH": 3.4672,
+      "below52": 3.4672,
+      "priceDate": "2026-12-08"
     },
     "META": {
-      "price": 650.6,
+      "price": 660.62,
       "ath": 796.25,
       "high52": 779.82,
-      "belowATH": 18.292,
-      "below52": 16.5705,
-      "priceDate": "2026-12-07"
+      "belowATH": 17.0336,
+      "below52": 15.2856,
+      "priceDate": "2026-12-08"
     },
     "MSFT": {
-      "price": 458.57,
+      "price": 476.88,
       "ath": 559.15,
       "high52": 559.15,
-      "belowATH": 17.988,
-      "below52": 17.988,
-      "priceDate": "2026-12-07"
+      "belowATH": 14.7134,
+      "below52": 14.7134,
+      "priceDate": "2026-12-08"
     },
     "MU": {
-      "price": 678.12,
+      "price": 665.15,
       "ath": 1255.0,
       "high52": 1255.0,
-      "belowATH": 45.9665,
-      "below52": 45.9665,
-      "priceDate": "2026-12-07"
+      "belowATH": 47.0,
+      "below52": 47.0,
+      "priceDate": "2026-12-08"
     },
     "NVDA": {
-      "price": 130.87,
+      "price": 129.86,
       "ath": 243.37,
       "high52": 243.37,
-      "belowATH": 46.2259,
-      "below52": 46.2259,
-      "priceDate": "2026-12-07"
+      "belowATH": 46.6409,
+      "below52": 46.6409,
+      "priceDate": "2026-12-08"
     },
     "PLTR": {
-      "price": 177.56,
+      "price": 184.42,
       "ath": 212.94,
       "high52": 212.94,
-      "belowATH": 16.615,
-      "below52": 16.615,
-      "priceDate": "2026-12-07"
+      "belowATH": 13.3934,
+      "below52": 13.3934,
+      "priceDate": "2026-12-08"
     },
     "SNDK": {
-      "price": 90.83,
+      "price": 89.6,
       "ath": 294.2987,
       "high52": 294.2987,
-      "belowATH": 69.1368,
-      "below52": 69.1368,
-      "priceDate": "2026-12-07"
+      "belowATH": 69.5547,
+      "below52": 69.5547,
+      "priceDate": "2026-12-08"
     },
     "SPCX": {
-      "price": 128.2,
+      "price": 135.13,
       "ath": 225.64,
       "high52": 225.64,
-      "belowATH": 43.1838,
-      "below52": 43.1838,
-      "priceDate": "2026-12-07"
+      "belowATH": 40.1126,
+      "below52": 40.1126,
+      "priceDate": "2026-12-08"
     }
   }
 }
